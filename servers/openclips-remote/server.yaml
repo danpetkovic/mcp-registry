@@ -1,0 +1,19 @@
+name: openclips-remote
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: marketing
+  tags:
+    - marketing
+    - video
+    - ai-video
+    - creative
+    - remote
+about:
+  title: OpenClips.ai (by Coinis)
+  description: Multi-model AI video, image, audio, and ad creative generation over hosted OAuth MCP with upfront Credit quotes
+  icon: https://www.google.com/s2/favicons?domain=openclips.ai&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://mcp.openclips.ai
